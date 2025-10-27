@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <link rel="stylesheet"href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+    <title>IP GEO Location!</title>
+  </head>
+  
+    <main class="container">
+      <form id="formulario">
+        <label for="">
+            Ip del usuario:
+            <input id="input" type="text" placeholder="Introduce aqui la IP" > <small>Ejemplo:193.32.171.218</small>
+        </label>
+        <button id="submit">Buscar informacion de esta IP</button>
+      </form>
+      <div style="margin: 20px 0px;">
+        <pre id="results"> 
+
+        </pre>
+    </div>
+    </main>
+  <source>
+    <script src="App.js"></script>
+  </source>
+</html>
